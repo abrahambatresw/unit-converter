@@ -1,0 +1,14 @@
+{
+  "name": "Scrim-s0p10j0u7v",
+  "description": "https://scrimba.com/s0p10j0u7v/head",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
